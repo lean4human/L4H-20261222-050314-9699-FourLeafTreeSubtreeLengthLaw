@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "7a14e9f271453e953b88cbe129622134cd4354907e5053014cf42fa722b03098",
-      "source": {
-        "revision": "66162d71a3e410b6740e22c95a352eddc1524b89",
-        "path": "README.md",
-        "sha256": "d12b4715e043b44a82ecb1dda2f0009c9efcea92c26e2716e9a46ee2503bf2b3",
-        "authors": [
-          "Fangyuan Lin"
-        ],
-        "locator": "Page 3, Section 1.1, Example 1.1",
-        "prior_credit": "Fangyuan Lin computes this law in Example 1.1 of the selected edition by counting the initial pairs of leaves at distance two and three and the spans of three and four leaves."
-      },
       "reading": {
         "en": {
           "statement": "Let $T$ consist of two adjacent internal vertices, each joined to two leaves, with all five edges of length one. Then $L_T=\\tfrac13\\,\\delta_{(2,4,5)}+\\tfrac23\\,\\delta_{(3,4,5)}$: the record $(W_2,W_3,W_4)$ equals $(2,4,5)$ with probability $\\tfrac13$ and $(3,4,5)$ with probability $\\tfrac23$.",
@@ -35,7 +23,43 @@
           "title": "两个内部顶点相邻的四叶树的长度分布",
           "value": "该例说明，重构问题的数据是无标号记录上的分布，而不是带标号的距离列表。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The first record arises from the eight listings whose first two leaves are siblings and the second from the other sixteen of the twenty-four listings; every other list, including lists of other lengths, has probability zero.",
+        "correspondence": {
+          "conclusion": "The record of span lengths after two, three and four leaves is two, four, five with probability one third, three, four, five with probability two thirds, and any other list with probability zero.",
+          "correspondence": "The two adjacent internal vertices are 0 and 1, the leaves are 2, 3, 4 and 5, every edge has length one, and the two point masses of the edition become the values one third and two thirds of the law at the two records.",
+          "definitions": "exampleTree is the simple graph on Fin 6 with edges joining 0 and 1, 0 and 2, 0 and 3, 1 and 4, and 1 and 5. lengthLaw G len x is the fraction of the leaf listings whose record of span lengths after two, three and four leaves equals x.",
+          "hypotheses": "The tree has two adjacent internal vertices, each joined to two leaves, and every edge has length one.",
+          "reviewer": "site-review-xJhOJ1F22L2YkW66C5mXYNDQGwSBIXDfFaTHPQNIyto",
+          "scope": "The single tree of Example 1.1.",
+          "source_statement": "Page 3, Section 1.1, Example 1.1: Therefore L_T = (1/3) δ_(2,4,5) + (2/3) δ_(3,4,5)"
+        },
+        "dependencies": "Mathlib with file-scope definitions of leaves, span lengths, leaf listings, length records and the length law of a tree on a finite vertex set, reduced weighted trees, isomorphisms of weighted trees, the subdivision of an edge and the tree of Example 1.1.",
+        "domains": "Records are finite lists of real numbers. The tree has vertices 0 to 5, with edges joining 0 and 1, 0 and 2, 0 and 3, 1 and 4, and 1 and 5.",
+        "evidence": {
+          "audit_sha256": "9c41db58e1f15d2162b02d65e0c3691c63d4283f18d3b08dc5c323bcfc0d9c87",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b3d4c12703f48078662cb282f3f0af7dcfdead9d54bcd27954221c1c25edeab3"
+        },
+        "nonvacuity": "The statement concerns one explicit tree that matches the description in the example: vertices 0 and 1 have degree three and the four leaves have degree one.",
+        "preparer": "site-publication-66162d71a3e410b6740e22c95a352eddc1524b89",
+        "reviewer": "site-review-xJhOJ1F22L2YkW66C5mXYNDQGwSBIXDfFaTHPQNIyto",
+        "source_sha256": "d12b4715e043b44a82ecb1dda2f0009c9efcea92c26e2716e9a46ee2503bf2b3",
+        "target_digest": "7a14e9f271453e953b88cbe129622134cd4354907e5053014cf42fa722b03098"
+      },
+      "source": {
+        "authors": [
+          "Fangyuan Lin"
+        ],
+        "locator": "Page 3, Section 1.1, Example 1.1",
+        "path": "README.md",
+        "prior_credit": "Fangyuan Lin computes this law in Example 1.1 of the selected edition by counting the initial pairs of leaves at distance two and three and the spans of three and four leaves.",
+        "revision": "66162d71a3e410b6740e22c95a352eddc1524b89",
+        "sha256": "d12b4715e043b44a82ecb1dda2f0009c9efcea92c26e2716e9a46ee2503bf2b3"
+      },
+      "state": "ready",
+      "target_digest": "7a14e9f271453e953b88cbe129622134cd4354907e5053014cf42fa722b03098"
     }
   }
 }
